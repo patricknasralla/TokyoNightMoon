@@ -1,5 +1,12 @@
 # Change Log
 
+## [1.1.5]
+
+- Aligned UI colors with the Zed Tokyo Night Moon theme: borders, inputs, dropdowns, widgets, menus, notifications and peek view now use #1b1e2e / #222436.
+- Active tab and empty editor pane now match the editor background.
+- More visible scrollbar sliders and status bar item highlights.
+- Brighter focus border.
+
 ## [1.1.4]
 
 - Tweaked Bold and Italic Settings again, needed to reset a few italicized elements.
